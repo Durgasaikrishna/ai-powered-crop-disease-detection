@@ -1,0 +1,168 @@
+{
+  "crops": {
+    "Tomato": {
+      "name": "Tomato",
+      "name_te": "టమోటా",
+      "ideal_climate": "Warm days (21-27°C) with good sunlight and well-drained loamy soil.",
+      "ideal_climate_te": "మంచి ఎండ మరియు నీరు నిల్వ ఉండని సారవంతమైన నేల (21-27°C ఉష్ణోగ్రత) అనుకూలం.",
+      "crop_care": [
+        "Use stakes or trellises to keep tomato stems and leaves off the wet ground.",
+        "Space plants properly so fresh air flows freely between leaves.",
+        "Remove lower yellow or soil-splashed leaves regularly."
+      ],
+      "crop_care_te": [
+        "టమోటా కొమ్మలు తడి నేలకు తగలకుండా కర్రలు లేదా పందిరి ఆధారం ఇవ్వండి.",
+        "మొక్కల మధ్య సరైన దూరం ఉంచడం వల్ల గాలి బాగా ప్రసరిస్తుంది.",
+        "క్రింది భాగంలో పసుపు రంగులోకి మారిన లేదా మట్టి అంటిన ఆకులను తొలగించండి."
+      ],
+      "water_management": "Water at the root zone in the morning instead of spraying water over the leaves. Avoid waterlogging.",
+      "water_management_te": "ఆకులపై కాకుండా మొక్కల మొదళ్ళ వద్ద ఉదయం వేళ నీరు పెట్టండి. పొలంలో నీరు నిల్వ ఉండకుండా చూడండి.",
+      "fertilizer_guidance": "Apply well-decomposed farmyard manure before planting and follow soil-test-based recommendations from your local agricultural officer.",
+      "fertilizer_guidance_te": "నాటుకునే ముందు బాగా చివికిన పశువుల ఎరువు వేయండి. మట్టి పరీక్ష ఆధారంగా స్థానిక వ్యవసాయ అధికారి సూచించిన ఎరువులు వాడండి."
+    },
+    "Potato": {
+      "name": "Potato",
+      "name_te": "బంగాళాదుంప (ఆలుగడ్డ)",
+      "ideal_climate": "Cool growing season (15-22°C) with loose, well-drained soil.",
+      "ideal_climate_te": "చల్లని వాతావరణం (15-22°C) మరియు గుల్లగా ఉండి నీరు ఇంకే నేల అనుకూలం.",
+      "crop_care": [
+        "Always plant certified, disease-free seed tubers.",
+        "Perform earthing-up (covering soil around stems) to protect developing potatoes from sunlight and blight spores.",
+        "Rotate crops every season; avoid planting potato or tomato in the exact same plot continuously."
+      ],
+      "crop_care_te": [
+        "ఎల్లప్పుడూ వ్యాధి రహిత సర్టిఫైడ్ విత్తన దుంపలనే నాటండి.",
+        "మొక్కల మొదళ్ళ వద్ద మట్టి ఎగదోయడం వల్ల దుంపలకు రక్షణ కలుగుతుంది.",
+        "ప్రతి సీజన్‌లో పంట మార్పిడి పాటించండి; వరుసగా ఒకే పొలంలో టమోటా లేదా బంగాళాదుంప వేయకండి."
+      ],
+      "water_management": "Keep soil evenly moist during tuber formation, especially avoiding sudden dry-wet cycles. Stop heavy watering before harvest.",
+      "water_management_te": "దుంపలు ఊరే సమయంలో నేలలో సమానమైన తేమ ఉండేలా చూడండి. కోతకు ముందు అధిక నీరు పెట్టడం తగ్గించండి.",
+      "fertilizer_guidance": "Balanced organic compost and potassium-rich nutrition based on local soil test advice helps build stronger disease tolerance.",
+      "fertilizer_guidance_te": "నేల పరీక్ష ఆధారంగా సేంద్రియ ఎరువులు మరియు పొటాషియం పోషకాలు సమతుల్యంగా వేయడం వల్ల వ్యాధి నిరోధకత పెరుగుతుంది."
+    },
+    "Corn": {
+      "name": "Corn (Maize)",
+      "name_te": "మొక్కజొన్న",
+      "ideal_climate": "Warm weather (20-30°C) with full sunlight and good drainage.",
+      "ideal_climate_te": "పూర్తి ఎండ మరియు నీరు నిల్వ ఉండని నేల (20-30°C) అనుకూలం.",
+      "crop_care": [
+        "Choose locally recommended disease-tolerant hybrid or improved varieties.",
+        "Keep fields free of weeds that harbor pests and increase humidity.",
+        "Clear or compost heavily infected crop debris after harvest."
+      ],
+      "crop_care_te": [
+        "స్థానికంగా సిఫారసు చేయబడిన వ్యాధి నిరోధక రకాలను ఎంచుకోండి.",
+        "పొలంలో కలుపు మొక్కలు లేకుండా శుభ్రంగా ఉంచండి.",
+        "పంట కోత తర్వాత వ్యాధి సోకిన ఆకులను మరియు వ్యర్థాలను పొలం నుండి తొలగించండి."
+      ],
+      "water_management": "Ensure adequate moisture during knee-high stage, tasseling, and cob-filling. Drain excess rainwater promptly.",
+      "water_management_te": "మోకాలి ఎత్తు దశ, పుష్పించే దశ మరియు కంకి గింజ పట్టే సమయంలో సరైన తేమ ఉండేలా చూడండి. అధిక వర్షపు నీటిని బయటకు పంపండి.",
+      "fertilizer_guidance": "Avoid excessive nitrogen fertilizer, as overly lush soft leaves attract fungal diseases. Confirm fertilizer schedules with your local agricultural officer.",
+      "fertilizer_guidance_te": "అధిక మోతాదులో నత్రజని ఎరువులు వాడకండి; దీనివల్ల ఆకులు మెత్తబడి తెగుళ్ళు త్వరగా సోకుతాయి. వ్యవసాయ అధికారి సలహా ప్రకారం ఎరువులు వేయండి."
+    },
+    "Rice": {
+      "name": "Rice (Paddy)",
+      "name_te": "వరి",
+      "ideal_climate": "Warm and humid climate (22-32°C) with clay or loamy water-retaining soil.",
+      "ideal_climate_te": "వెచ్చని మరియు తేమతో కూడిన వాతావరణం (22-32°C) మరియు బంకమట్టి నేలలు అనుకూలం.",
+      "crop_care": [
+        "Treat seeds before sowing as advised by your local Krishi Vigyan Kendra.",
+        "Maintain proper spacing during transplanting so sunlight reaches the base of plants.",
+        "Keep bunds clean and free from grassy weeds."
+      ],
+      "crop_care_te": [
+        "విత్తే ముందు స్థానిక కృషి విజ్ఞాన కేంద్రం సూచనల ప్రకారం విత్తన శుద్ధి చేయండి.",
+        "నాట్లు వేసేటప్పుడు మొక్కల మధ్య సరైన దూరం ఉంచడం వల్ల సూర్యరశ్మి బాగా తగులుతుంది.",
+        "గట్లపై కలుపు మొక్కలు లేకుండా శుభ్రంగా ఉంచండి."
+      ],
+      "water_management": "Use alternate wetting and drying where possible instead of keeping deep stagnant water continuously. Drain water temporarily if bacterial blight appears.",
+      "water_management_te": "పొలంలో ఎల్లప్పుడూ లోతైన నీరు నిల్వ ఉంచకుండా అవసరం మేరకు తడి-ఆరు పద్ధతిని పాటించండి. బాక్టీరియా తెగులు కనిపిస్తే నీటిని తాత్కాలికంగా తీసివేయండి.",
+      "fertilizer_guidance": "Apply nitrogen in split doses rather than all at once. Use a Leaf Color Chart or agricultural officer advice to avoid excess urea.",
+      "fertilizer_guidance_te": "నత్రజని ఎరువులను ఒకేసారి కాకుండా దశలవారీగా వేయండి. అధిక యూరియా వాడకాన్ని నివారించేందుకు పత్ర హరిత పట్టిక లేదా వ్యవసాయ అధికారి సలహా తీసుకోండి."
+    },
+    "Apple": {
+      "name": "Apple",
+      "name_te": "ఆపిల్",
+      "ideal_climate": "Temperate cool climate with cold winter dormancy and well-drained soil.",
+      "ideal_climate_te": "చల్లని శీతాకాలం మరియు నీరు నిల్వ ఉండని సారవంతమైన నేలలు అనుకూలం.",
+      "crop_care": [
+        "Prune trees during winter dormancy to open the canopy for sunlight and airflow.",
+        "Collect and destroy fallen infected leaves and mummified fruits from the orchard floor.",
+        "Sanitize pruning tools between trees."
+      ],
+      "crop_care_te": [
+        "చలికాలంలో కొమ్మల కత్తిరింపు చేసి చెట్టులో గాలి, వెలుతురు బాగా తగిలేలా చూడండి.",
+        "రాలిన వ్యాధిగ్రస్త ఆకులు మరియు పాడైన కాయలను తోట నుండి తొలగించండి.",
+        "కొమ్మలు కత్తిరించే కత్తెరలను ఒక చెట్టు నుండి మరొక చెట్టుకు వాడే ముందు శుభ్రం చేయండి."
+      ],
+      "water_management": "Drip irrigation around the root drip-line keeps foliage dry and prevents fungal spores from spreading.",
+      "water_management_te": "వేర్ల చుట్టూ డ్రిప్ పద్ధతిలో నీరు ఇవ్వడం వల్ల ఆకులు తడవకుండా ఫంగస్ వ్యాప్తి తగ్గుతుంది.",
+      "fertilizer_guidance": "Follow orchard soil and leaf nutrient testing guidance from horticulture specialists before applying fertilizers.",
+      "fertilizer_guidance_te": "తోటమాలి నిపుణుల సూచన మేరకు మట్టి మరియు ఆకు పరీక్షలు చేయించి ఎరువులు వేయండి."
+    },
+    "Grape": {
+      "name": "Grape",
+      "name_te": "ద్రాక్ష",
+      "ideal_climate": "Warm, dry sunny climate with good air flow and well-drained sandy loam soil.",
+      "ideal_climate_te": "వెచ్చని, ఎండ ఎక్కువగా ఉండే వాతావరణం మరియు నీరు త్వరగా ఇంకే ఇసుకతో కూడిన గరప నేలలు అనుకూలం.",
+      "crop_care": [
+        "Train vines properly on trellises and remove excess dense shoots so clusters get light and breeze.",
+        "Clean up fallen leaves and dried berries after pruning.",
+        "Inspect vine leaves weekly after rain or morning dew."
+      ],
+      "crop_care_te": [
+        "తీగలను పందిరిపై సరిగ్గా పెంచి, అదనపు గుబురు కొమ్మలను తొలగించడం వల్ల గుత్తులకు గాలి, వెలుతురు అందుతుంది.",
+        "కత్తిరింపు తర్వాత రాలిన ఆకులు మరియు ఎండిన కాయలను తోటలో ఉంచకుండా తొలగించండి.",
+        "వర్షం లేదా మంచు పడిన తర్వాత వారానికి ఒకసారి ఆకులను పరిశీలించండి."
+      ],
+      "water_management": "Prefer drip irrigation and avoid overhead watering. Reduce watering slightly during berry ripening to protect fruit quality.",
+      "water_management_te": "డ్రిప్ పద్ధతిలో నీరు అందించండి. కాయలు పక్వానికి వచ్చే సమయంలో నీటి పరిమాణాన్ని కొద్దిగా తగ్గించండి.",
+      "fertilizer_guidance": "Use organic compost and balanced micronutrients guided by petiole/soil testing through your local horticulture officer.",
+      "fertilizer_guidance_te": "స్థానిక ఉద్యానవన అధికారి సలహా మేరకు సేంద్రియ ఎరువులు మరియు సూక్ష్మ పోషకాలు వేయండి."
+    }
+  },
+  "general_recommendations": {
+    "prevention_tips": {
+      "en": [
+        "Inspect crop leaves regularly (especially the underside of lower leaves) early in the morning.",
+        "Remove and safely dispose of severely infected leaves away from healthy plants.",
+        "Keep proper spacing between plants so leaves dry quickly after rain or dew.",
+        "Always clean farm tools after working in an infected section of the field.",
+        "Use healthy, certified seeds and practice crop rotation each season."
+      ],
+      "te": [
+        "ప్రతి వారం ఉదయం వేళల్లో మొక్కల ఆకులను (ముఖ్యంగా క్రింది ఆకుల అడుగు భాగాన్ని) పరిశీలించండి.",
+        "వ్యాధి తీవ్రంగా సోకిన ఆకులను తుంచి ఆరోగ్యకరమైన మొక్కలకు దూరంగా పారవేయండి.",
+        "మొక్కల మధ్య సరైన దూరం ఉంచితే వర్షం లేదా మంచు తర్వాత ఆకులు త్వరగా ఆరిపోతాయి.",
+        "తెగులు సోకిన ప్రాంతంలో పని చేసిన తర్వాత వ్యవసాయ పనిముట్లను శుభ్రం చేయండి.",
+        "ఎల్లప్పుడూ ఆరోగ్యకరమైన సర్టిఫైడ్ విత్తనాలు వాడండి మరియు పంట మార్పిడి పాటించండి."
+      ]
+    },
+    "water_management_tips": {
+      "en": [
+        "Water crops early in the morning so any splashes dry out during the daytime sun.",
+        "Direct water to the base/roots rather than wetting the leaves.",
+        "Make proper drainage channels before monsoon to prevent root rot and fungal spread."
+      ],
+      "te": [
+        "ఉదయం పూట నీరు పెట్టడం వల్ల పొరపాటున ఆకులపై పడిన నీరు పగటి ఎండకు ఆరిపోతుంది.",
+        "ఆకులపై కాకుండా మొక్కల మొదళ్ళ వద్ద నీరు అందించండి.",
+        "వర్షాకాలానికి ముందే పొలంలో అదనపు నీరు పోయే కాలువలను సిద్ధం చేసుకోండి."
+      ]
+    },
+    "fertilizer_tips": {
+      "en": [
+        "Get a soil health card / soil test done before the sowing season.",
+        "Combine organic compost or farmyard manure with balanced nutrients.",
+        "Do not overuse urea/nitrogen, as soft fast-growing leaves are easily attacked by pests and diseases.",
+        "Consult your local agricultural officer or Krishi Vigyan Kendra (KVK) for exact fertilizer quantities."
+      ],
+      "te": [
+        "పంట వేసే ముందు తప్పనిసరిగా మట్టి పరీక్ష (సాయిల్ హెల్త్ కార్డ్) చేయించుకోండి.",
+        "సేంద్రియ ఎరువులతో పాటు సమతుల్య పోషకాలను కలిపి వాడండి.",
+        "యూరియాను అవసరానికి మించి వాడకండి; దీనివల్ల ఆకులు మెత్తబడి చీడపీడలు త్వరగా ఆశిస్తాయి.",
+        "సరైన ఎరువుల మోతాదు కోసం స్థానిక వ్యవసాయ అధికారి లేదా KVK నిపుణులను సంప్రదించండి."
+      ]
+    }
+  }
+}

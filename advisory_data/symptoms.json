@@ -1,0 +1,295 @@
+{
+  "symptoms": {
+    "Tomato___Early_blight": {
+      "en": [
+        "Brown to dark spots appear on older lower leaves.",
+        "Spots often show ring-like circles (like a target board).",
+        "Yellowing develops around the brown spots and affected leaves may dry and drop."
+      ],
+      "te": [
+        "మొక్క క్రింది భాగంలోని పాత ఆకులపై గోధుమ లేదా నలుపు రంగు మచ్చలు కనిపిస్తాయి.",
+        "మచ్చల లోపల వలయాకారపు గీతలు (టార్గెట్ బోర్డు లాగా) ఉంటాయి.",
+        "మచ్చల చుట్టూ ఆకు పసుపు రంగులోకి మారి ఎండి రాలిపోతుంది."
+      ]
+    },
+    "Tomato___Late_blight": {
+      "en": [
+        "Large, irregular water-soaked dark green or brown patches on leaves.",
+        "White fuzzy growth may appear under the leaf in damp morning weather.",
+        "Stems and fruits can also turn dark brown and rot quickly."
+      ],
+      "te": [
+        "ఆకులపై నీరు పట్టినట్లుగా పెద్ద ముదురు ఆకుపచ్చ లేదా గోధుమ రంగు మచ్చలు వస్తాయి.",
+        "తేమ ఎక్కువగా ఉన్న ఉదయం వేళ ఆకు అడుగు భాగంలో తెల్లని బూజు లాగా కనిపించవచ్చు.",
+        "కాండం మరియు కాయలపై కూడా నల్లటి మచ్చలు వచ్చి త్వరగా కుళ్ళిపోతాయి."
+      ]
+    },
+    "Tomato___Bacterial_spot": {
+      "en": [
+        "Small dark water-soaked spots on leaves that later turn brown or black.",
+        "Spots may have a thin yellow halo around them.",
+        "Leaves look tattered or scorched and drop early."
+      ],
+      "te": [
+        "ఆకులపై చిన్న నీటి మచ్చల్లా మొదలై తర్వాత గోధుమ లేదా నలుపు రంగులోకి మారతాయి.",
+        "మచ్చల చుట్టూ సన్నని పసుపు రంగు వలయం కనిపించవచ్చు.",
+        "ఆకులు చినిగినట్లుగా మారి త్వరగా రాలిపోతాయి."
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "en": [
+        "Pale green or yellow patches on the upper side of older leaves.",
+        "Olive-green to velvety purplish mold on the underside of the leaf.",
+        "Leaves curl, wither, and fall off in humid greenhouses or dense fields."
+      ],
+      "te": [
+        "పాత ఆకుల పైభాగంలో లేత ఆకుపచ్చ లేదా పసుపు రంగు మచ్చలు కనిపిస్తాయి.",
+        "ఆకు అడుగు భాగంలో ఆకుపచ్చ లేదా ఊదా రంగు వెల్వెట్ లాంటి బూజు ఉంటుంది.",
+        "గాలి తక్కువగా ఉన్నప్పుడు ఆకులు ముడుచుకుని ఎండిపోతాయి."
+      ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "en": [
+        "Many small circular spots with dark brown edges and grey-white centers.",
+        "Starts on lower leaves near the soil and moves upward.",
+        "Heavy infection causes leaves to turn yellow and drop."
+      ],
+      "te": [
+        "ఆకులపై ముదురు గోధుమ అంచులతో, మధ్యలో బూడిద-తెలుపు రంగులో చిన్న గుండ్రని మచ్చలు వస్తాయి.",
+        "మొదట మట్టికి దగ్గరగా ఉన్న క్రింది ఆకులపై మొదలై పైకి వ్యాపిస్తాయి.",
+        "తెగులు ఎక్కువైతే ఆకులు పసుపుగా మారి రాలిపోతాయి."
+      ]
+    },
+    "Tomato___Yellow_Leaf_Curl_Virus": {
+      "en": [
+        "New leaves curl upward like a cup and stay very small.",
+        "Leaf edges turn bright yellow while veins may remain green.",
+        "Plant growth becomes stunted with fewer flowers and fruits."
+      ],
+      "te": [
+        "కొత్త ఆకులు గిన్నెలాగా పైకి ముడుచుకుని చిన్నవిగా ఉండిపోతాయి.",
+        "ఆకుల అంచులు పసుపు రంగులోకి మారతాయి.",
+        "మొక్క పెరుగుదల ఆగిపోయి పూత, కాత తగ్గిపోతాయి."
+      ]
+    },
+    "Tomato___healthy": {
+      "en": [
+        "Leaves are bright green, firm, and free from dark spots or curling.",
+        "No mold, wilting, or yellow halos are visible."
+      ],
+      "te": [
+        "ఆకులు స్వచ్ఛమైన ఆకుపచ్చ రంగులో దృఢంగా ఉన్నాయి.",
+        "ఎలాంటి మచ్చలు, బూజు లేదా ఆకు ముడుత లక్షణాలు లేవు."
+      ]
+    },
+    "Potato___Early_blight": {
+      "en": [
+        "Dark brown circular spots with concentric rings on older leaves.",
+        "Yellowing tissue around the spots.",
+        "Leaves gradually dry out from bottom to top."
+      ],
+      "te": [
+        "పాత ఆకులపై వలయాకారపు ముదురు గోధుమ మచ్చలు కనిపిస్తాయి.",
+        "మచ్చల చుట్టూ ఆకు పసుపు రంగులోకి మారుతుంది.",
+        "క్రింది ఆకుల నుండి పైకి క్రమంగా ఆకులు ఎండిపోతాయి."
+      ]
+    },
+    "Potato___Late_blight": {
+      "en": [
+        "Dark greenish-black wet-looking blotches on leaf tips and edges.",
+        "White powdery mold on the underside during cool damp weather.",
+        "Badly infected plants give off a rotting smell and collapse quickly."
+      ],
+      "te": [
+        "ఆకుల చివర్లు మరియు అంచులపై ముదురు నలుపు-ఆకుపచ్చ తడి మచ్చలు వస్తాయి.",
+        "చల్లని తేమ వాతావరణంలో ఆకు క్రింది భాగంలో తెల్లని బూజు కనిపిస్తుంది.",
+        "తెగులు ఎక్కువైతే మొక్కలు కుళ్ళిన వాసనతో త్వరగా ఎండిపోతాయి."
+      ]
+    },
+    "Potato___healthy": {
+      "en": [
+        "Uniform deep green leaves with healthy veins.",
+        "No dark blotches, rings, or wilting present."
+      ],
+      "te": [
+        "ఆకులు సమానమైన ముదురు ఆకుపచ్చ రంగుతో ఆరోగ్యంగా ఉన్నాయి.",
+        "ఎలాంటి మచ్చలు లేదా వాడిపోయిన లక్షణాలు లేవు."
+      ]
+    },
+    "Corn___Common_rust": {
+      "en": [
+        "Small cinnamon-brown raised powdery spots scattered on both sides of the leaf.",
+        "Spots turn dark brown or black as the season advances.",
+        "Severe infection causes leaves to yellow and dry early."
+      ],
+      "te": [
+        "ఆకు పైభాగంలోనూ, క్రింది భాగంలోనూ చిన్న గోధుమ రంగు పొడి పొక్కులు కనిపిస్తాయి.",
+        "కాలక్రమేణా ఈ పొక్కులు ముదురు గోధుమ లేదా నలుపు రంగులోకి మారతాయి.",
+        "ఎక్కువైనప్పుడు ఆకులు పసుపు రంగులోకి మారి త్వరగా ఎండిపోతాయి."
+      ]
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "en": [
+        "Long cigar-shaped greyish-green to tan lesions along the leaf.",
+        "Lesions can grow several centimeters long and merge together.",
+        "Leaves dry up prematurely, weakening cob grain filling."
+      ],
+      "te": [
+        "ఆకులపై పొడవైన బూడిద-ఆకుపచ్చ లేదా గోధుమ రంగు చారలు ఏర్పడతాయి.",
+        "ఈ మచ్చలు పెద్దవై కలిసిపోయి ఆకు మొత్తం ఎండిపోయేలా చేస్తాయి.",
+        "కంకిలో గింజలు సరిగ్గా నిండకపోవచ్చు."
+      ]
+    },
+    "Corn___Cercospora_leaf_spot_Gray_leaf_spot": {
+      "en": [
+        "Rectangular grey to tan spots bordered neatly by leaf veins.",
+        "Spots start on lower leaves and spread upward in humid weather.",
+        "Leaves may turn brown and die back early."
+      ],
+      "te": [
+        "ఆకు ఈనెల మధ్యలో దీర్ఘచతురస్రాకారపు బూడిద లేదా గోధుమ రంగు మచ్చలు కనిపిస్తాయి.",
+        "తేమ వాతావరణంలో క్రింది ఆకుల నుండి పైకి వ్యాపిస్తాయి.",
+        "ఆకులు త్వరగా ఎండిపోవచ్చు."
+      ]
+    },
+    "Corn___healthy": {
+      "en": [
+        "Long green leaves with clear parallel veins and no powdery bumps or grey patches."
+      ],
+      "te": [
+        "ఆకులు పొడవుగా, పచ్చగా ఉండి ఎలాంటి మచ్చలు లేదా పొడి పొక్కులు లేకుండా ఆరోగ్యంగా ఉన్నాయి."
+      ]
+    },
+    "Rice___Bacterial_leaf_blight": {
+      "en": [
+        "Water-soaked yellow-orange stripes starting at leaf tips or edges.",
+        "Edges become wavy and turn pale yellow or straw-colored as they dry.",
+        "Morning dew may show milky droplets on young lesions."
+      ],
+      "te": [
+        "ఆకు చివర్లు లేదా అంచుల నుండి నీరు పట్టినట్లు పసుపు-నారింజ చారలు మొదలవుతాయి.",
+        "ఆకు అంచులు అలల మాదిరిగా మారి ఎండిన గడ్డి రంగులోకి మారతాయి.",
+        "ఉదయం మంచులో లేత మచ్చలపై పాల లాంటి బిందువులు కనిపించవచ్చు."
+      ]
+    },
+    "Rice___Brown_spot": {
+      "en": [
+        "Round or oval dark brown spots with a light yellow halo.",
+        "Older spots may have a grey center.",
+        "Can also cause dark spots on rice husks/grains."
+      ],
+      "te": [
+        "ఆకులపై గుండ్రని లేదా కోడిగుడ్డు ఆకారంలో ముదురు గోధుమ మచ్చలు, వాటి చుట్టూ పసుపు వలయం ఉంటుంది.",
+        "పాత మచ్చల మధ్యలో బూడిద రంగు కనిపించవచ్చు.",
+        "వరి గింజల పొట్టుపై కూడా గోధుమ మచ్చలు రావచ్చు."
+      ]
+    },
+    "Rice___Leaf_smut": {
+      "en": [
+        "Small slightly raised black or dark brown dots scattered on the leaf blade.",
+        "Spots do not merge easily and look like tiny charcoal flecks.",
+        "Leaf tips may turn slightly yellow in heavy cases."
+      ],
+      "te": [
+        "ఆకుపై చిన్న బొగ్గు కణాల లాగా నల్లని లేదా ముదురు గోధుమ రంగు చుక్కలు కనిపిస్తాయి.",
+        "తెగులు ఎక్కువైతే ఆకుల చివర్లు కొద్దిగా పసుపు రంగులోకి మారవచ్చు."
+      ]
+    },
+    "Rice___Leaf_blast": {
+      "en": [
+        "Diamond-shaped (spindle-shaped) spots with pointed ends.",
+        "Centers are whitish-grey with dark brown borders.",
+        "Several spots can join and dry out the whole leaf."
+      ],
+      "te": [
+        "ఆకులపై కంటి లేదా వజ్రం ఆకారంలో మొనదేలిన మచ్చలు కనిపిస్తాయి.",
+        "మచ్చల మధ్యలో తెలుపు-బూడిద రంగు, అంచుల్లో ముదురు గోధుమ రంగు ఉంటాయి.",
+        "అనేక మచ్చలు కలిసి ఆకు మొత్తం ఎండిపోవచ్చు."
+      ]
+    },
+    "Rice___healthy": {
+      "en": [
+        "Smooth bright green rice blades without diamond lesions, brown dots, or dried wavy edges."
+      ],
+      "te": [
+        "వరి ఆకులు ఎటువంటి మచ్చలు, చుక్కలు లేదా ఎండిన అంచులు లేకుండా పచ్చగా ఆరోగ్యంగా ఉన్నాయి."
+      ]
+    },
+    "Apple___Apple_scab": {
+      "en": [
+        "Olive-green to dark velvety spots on upper or lower leaf surfaces.",
+        "Infected leaves may twist, pucker, and drop early."
+      ],
+      "te": [
+        "ఆకులపై ఆలివ్-ఆకుపచ్చ లేదా నల్లని వెల్వెట్ లాంటి మచ్చలు కనిపిస్తాయి.",
+        "వ్యాధి సోకిన ఆకులు ముడుచుకుని త్వరగా రాలిపోవచ్చు."
+      ]
+    },
+    "Apple___Black_rot": {
+      "en": [
+        "Small purple flecks that enlarge into brown circular 'frog-eye' spots.",
+        "Center turns tan while edges stay purple-brown."
+      ],
+      "te": [
+        "చిన్న ఊదా చుక్కలు పెద్దవై కప్ప కన్ను ఆకారంలో గోధుమ మచ్చలుగా మారతాయి.",
+        "మధ్యలో లేత గోధుమ రంగు, అంచులు ఊదా రంగులో ఉంటాయి."
+      ]
+    },
+    "Apple___Cedar_apple_rust": {
+      "en": [
+        "Bright yellow-orange spots on the top of apple leaves.",
+        "Tiny black dots appear in the center of the orange spots."
+      ],
+      "te": [
+        "ఆపిల్ ఆకు పైభాగంలో ప్రకాశవంతమైన పసుపు-నారింజ మచ్చలు వస్తాయి.",
+        "నారింజ మచ్చల మధ్యలో చిన్న నల్ల చుక్కలు కనిపిస్తాయి."
+      ]
+    },
+    "Apple___healthy": {
+      "en": [
+        "Clean green apple leaves with smooth edges and no orange or dark spots."
+      ],
+      "te": [
+        "ఆపిల్ ఆకులు ఎటువంటి మచ్చలు లేకుండా శుభ్రంగా, ఆకుపచ్చగా ఉన్నాయి."
+      ]
+    },
+    "Grape___Black_rot": {
+      "en": [
+        "Small reddish-brown circular spots on grape leaves with dark borders.",
+        "Tiny black pinhead-sized dots visible inside the tan spot center."
+      ],
+      "te": [
+        "ద్రాక్ష ఆకులపై ముదురు అంచులతో ఎరుపు-గోధుమ రంగు గుండ్రని మచ్చలు కనిపిస్తాయి.",
+        "మచ్చల లోపల సూది మొనంత చిన్న నల్ల చుక్కలు కనిపించవచ్చు."
+      ]
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "en": [
+        "Yellow or reddish stripes between green leaf veins (tiger-stripe pattern).",
+        "Stripe centers may dry out and turn brown."
+      ],
+      "te": [
+        "ఆకు ఈనెల మధ్యలో పసుపు లేదా ఎరుపు చారలు (పులి చారల మాదిరిగా) ఏర్పడతాయి.",
+        "క్రమంగా ఆ చారలు ఎండి గోధుమ రంగులోకి మారతాయి."
+      ]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "en": [
+        "Irregular dark brown or reddish spots on older grape leaves.",
+        "Leaves curl, dry out, and drop early."
+      ],
+      "te": [
+        "పాత ద్రాక్ష ఆకులపై క్రమరహిత ముదురు గోధుమ లేదా ఎరుపు మచ్చలు కనిపిస్తాయి.",
+        "ఆకులు ముడుచుకుని ఎండి రాలిపోతాయి."
+      ]
+    },
+    "Grape___healthy": {
+      "en": [
+        "Healthy green grapevine leaves with no tiger stripes or brown spots."
+      ],
+      "te": [
+        "ద్రాక్ష ఆకులు ఎటువంటి చారలు లేదా మచ్చలు లేకుండా ఆరోగ్యంగా ఉన్నాయి."
+      ]
+    }
+  }
+}

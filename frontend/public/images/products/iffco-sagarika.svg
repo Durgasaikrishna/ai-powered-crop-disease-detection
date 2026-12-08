@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" fill="none">
+  <rect width="320" height="220" rx="16" fill="#ECFDF5"/>
+  <circle cx="160" cy="115" r="82" fill="#A7F3D0"/>
+  <rect x="140" y="26" width="40" height="18" rx="4" fill="#166534"/>
+  <path d="M134 44 H186 L200 68 V186 Q200 196 190 196 H130 Q120 196 120 186 V68 Z" fill="#FFFFFF" stroke="#15803D" stroke-width="3"/>
+  <rect x="120" y="80" width="80" height="86" fill="#D1FAE5"/>
+  <text x="160" y="71" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#166534">GROWTH PROMOTER • 500 ml</text>
+  <path d="M140 126 C140 104 156 94 178 98 C174 118 160 130 140 126 Z" fill="#059669"/>
+  <text x="160" y="148" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#064E3B">IFFCO Sagarika</text>
+  <text x="160" y="162" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#065F46">Seaweed Bio-Stimulant</text>
+</svg>

@@ -1,0 +1,305 @@
+{
+  "disclaimer": {
+    "en": "Important Advisory Notice: AI disease predictions are provided for guidance only. Results can vary depending on photo lighting and leaf condition. Please verify uncertain results and always consult a local agricultural officer or qualified agronomist before applying any pesticides or fertilizers.",
+    "te": "ముఖ్య సూచన: AI వ్యాధి గుర్తింపు ఫలితాలు కేవలం మార్గదర్శకం మాత్రమే. ఫోటో వెలుతురు మరియు ఆకు స్థితిని బట్టి ఫలితం మారవచ్చు. సందేహం ఉన్నట్లయితే, పురుగుమందులు లేదా ఎరువులు వాడే ముందు తప్పనిసరిగా మీ సమీప వ్యవసాయ అధికారి లేదా వ్యవసాయ శాస్త్రవేత్తను సంప్రదించండి."
+  },
+  "diseases": {
+    "Tomato___Early_blight": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Early Blight",
+      "disease_name_te": "ముందస్తు ఆకు మచ్చ తెగులు (ఎర్లీ బ్లైట్)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర (ఫంగల్) వ్యాధి",
+      "summary": "Your tomato plant may have a fungal disease called Early Blight. It commonly affects older lower leaves first and can spread if damp weather continues.",
+      "summary_te": "మీ టమోటా మొక్కకు 'ముందస్తు ఆకు మచ్చ తెగులు' అనే ఫంగల్ వ్యాధి సోకినట్లు కనిపిస్తోంది. ఇది మొదట క్రింది పాత ఆకులపై మొదలై తేమ వాతావరణంలో వేగంగా వ్యాపిస్తుంది."
+    },
+    "Tomato___Late_blight": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Late Blight",
+      "disease_name_te": "ఆలస్య ఆకు మాడు తెగులు (లేట్ బ్లైట్)",
+      "is_healthy": false,
+      "category": "Fungal-like Disease",
+      "category_te": "శిలీంధ్ర జాతి వ్యాధి",
+      "summary": "Your tomato plant shows signs of Late Blight, a fast-spreading disease that thrives in cool, wet, and cloudy weather.",
+      "summary_te": "మీ టమోటా మొక్కకు 'లేట్ బ్లైట్' వ్యాధి లక్షణాలు ఉన్నాయి. చల్లని, వర్షపు మరియు మేఘావృత వాతావరణంలో ఇది చాలా వేగంగా వ్యాపిస్తుంది."
+    },
+    "Tomato___Bacterial_spot": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Bacterial Spot",
+      "disease_name_te": "బాక్టీరియా మచ్చ తెగులు",
+      "is_healthy": false,
+      "category": "Bacterial Disease",
+      "category_te": "బాక్టీరియా వ్యాధి",
+      "summary": "Your tomato leaf shows signs of Bacterial Spot. It spreads easily through rain splash and wet leaves.",
+      "summary_te": "మీ టమోటా ఆకుపై బాక్టీరియా మచ్చ తెగులు లక్షణాలు కనిపిస్తున్నాయి. వర్షపు చినుకులు మరియు తడి ఆకుల ద్వారా ఇది సులభంగా వ్యాపిస్తుంది."
+    },
+    "Tomato___Leaf_Mold": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Leaf Mold",
+      "disease_name_te": "ఆకు బూజు తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your tomato plant may have Leaf Mold, which develops when humidity is high and air circulation around plants is low.",
+      "summary_te": "మీ టమోటా మొక్కకు ఆకు బూజు తెగులు సోకి ఉండవచ్చు. గాలి ప్రసరణ తక్కువగా ఉండి తేమ ఎక్కువగా ఉన్నప్పుడు ఇది వస్తుంది."
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Septoria Leaf Spot",
+      "disease_name_te": "సెప్టోరియా ఆకు మచ్చ తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your tomato plant shows signs of Septoria Leaf Spot, a common fungal leaf disease that weakens the plant by causing leaves to drop early.",
+      "summary_te": "మీ టమోటా మొక్కకు సెప్టోరియా ఆకు మచ్చ తెగులు సోకినట్లు కనిపిస్తోంది. దీనివల్ల ఆకులు త్వరగా రాలిపోయి మొక్క బలహీనపడుతుంది."
+    },
+    "Tomato___Yellow_Leaf_Curl_Virus": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Yellow Leaf Curl Virus",
+      "disease_name_te": "ఆకు ముడుత మరియు పసుపు వైరస్ తెగులు",
+      "is_healthy": false,
+      "category": "Viral Disease",
+      "category_te": "వైరస్ వ్యాధి",
+      "summary": "Your tomato plant may be affected by Yellow Leaf Curl Virus, which is commonly carried from plant to plant by whiteflies.",
+      "summary_te": "మీ టమోటా మొక్కకు పసుపు ఆకు ముడుత వైరస్ సోకి ఉండవచ్చు. ఈ వ్యాధి ప్రధానంగా తెల్లదోమల ద్వారా ఒక మొక్క నుండి మరొక మొక్కకు వ్యాపిస్తుంది."
+    },
+    "Tomato___healthy": {
+      "crop": "Tomato",
+      "crop_te": "టమోటా",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Great news! Your tomato leaf looks healthy with no visible signs of disease.",
+      "summary_te": "శుభవార్త! మీ టమోటా ఆకు ఆరోగ్యంగా ఉంది, ఎలాంటి వ్యాధి లక్షణాలు కనిపించడం లేదు."
+    },
+    "Potato___Early_blight": {
+      "crop": "Potato",
+      "crop_te": "బంగాళాదుంప (ఆలుగడ్డ)",
+      "disease_name": "Early Blight",
+      "disease_name_te": "ముందస్తు ఆకు మచ్చ తెగులు (ఎర్లీ బ్లైట్)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your potato plant may have Early Blight, a fungal infection that creates dark ringed spots on leaves and reduces tuber yield if untreated.",
+      "summary_te": "మీ బంగాళాదుంప మొక్కకు ముందస్తు ఆకు మచ్చ తెగులు సోకి ఉండవచ్చు. దీనిని పట్టించుకోకపోతే దిగుబడి తగ్గుతుంది."
+    },
+    "Potato___Late_blight": {
+      "crop": "Potato",
+      "crop_te": "బంగాళాదుంప (ఆలుగడ్డ)",
+      "disease_name": "Late Blight",
+      "disease_name_te": "ఆలస్య ఆకు మాడు తెగులు (లేట్ బ్లైట్)",
+      "is_healthy": false,
+      "category": "Fungal-like Disease",
+      "category_te": "శిలీంధ్ర జాతి వ్యాధి",
+      "summary": "Your potato plant shows signs of Late Blight, a serious disease in cool, moist conditions that can damage both leaves and potato tubers.",
+      "summary_te": "మీ బంగాళాదుంప మొక్కకు లేట్ బ్లైట్ వ్యాధి లక్షణాలు కనిపిస్తున్నాయి. చల్లని మరియు తేమ వాతావరణంలో ఇది ఆకులతో పాటు దుంపలను కూడా దెబ్బతీస్తుంది."
+    },
+    "Potato___healthy": {
+      "crop": "Potato",
+      "crop_te": "బంగాళాదుంప (ఆలుగడ్డ)",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Your potato leaf looks healthy and green with no clear signs of disease.",
+      "summary_te": "మీ బంగాళాదుంప ఆకు ఆరోగ్యంగా మరియు పచ్చగా ఉంది."
+    },
+    "Corn___Common_rust": {
+      "crop": "Corn",
+      "crop_te": "మొక్కజొన్న",
+      "disease_name": "Common Rust",
+      "disease_name_te": "సాధారణ కుంకుమ తెగులు (రస్ట్)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your corn plant may have Common Rust, a fungal disease that creates small reddish-brown powdery bumps on leaves.",
+      "summary_te": "మీ మొక్కజొన్న పంటకు కుంకుమ తెగులు సోకి ఉండవచ్చు. దీనివల్ల ఆకులపై ఎరుపు-గోధుమ రంగు పొడి మచ్చలు ఏర్పడతాయి."
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "crop": "Corn",
+      "crop_te": "మొక్కజొన్న",
+      "disease_name": "Northern Leaf Blight",
+      "disease_name_te": "మొక్కజొన్న ఆకు మాడు తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your corn plant shows signs of Northern Leaf Blight, which causes long greyish-green or tan patches on leaves.",
+      "summary_te": "మీ మొక్కజొన్న ఆకుపై ఆకు మాడు తెగులు లక్షణాలు కనిపిస్తున్నాయి. ఆకులపై పొడవైన బూడిద లేదా గోధుమ మచ్చలు వస్తాయి."
+    },
+    "Corn___Cercospora_leaf_spot_Gray_leaf_spot": {
+      "crop": "Corn",
+      "crop_te": "మొక్కజొన్న",
+      "disease_name": "Gray Leaf Spot",
+      "disease_name_te": "బూడిద ఆకు మచ్చ తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your corn leaf shows signs of Gray Leaf Spot, a fungal disease common in warm and humid conditions.",
+      "summary_te": "మీ మొక్కజొన్న ఆకుకు బూడిద ఆకు మచ్చ తెగులు సోకినట్లు కనిపిస్తోంది. వెచ్చని మరియు తేమ వాతావరణంలో ఇది ఎక్కువగా కనిపిస్తుంది."
+    },
+    "Corn___healthy": {
+      "crop": "Corn",
+      "crop_te": "మొక్కజొన్న",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Your corn leaf appears healthy and vigorous with no disease spots.",
+      "summary_te": "మీ మొక్కజొన్న ఆకు ఆరోగ్యంగా ఉంది, వ్యాధి మచ్చలు లేవు."
+    },
+    "Rice___Bacterial_leaf_blight": {
+      "crop": "Rice",
+      "crop_te": "వరి",
+      "disease_name": "Bacterial Leaf Blight",
+      "disease_name_te": "వరి బాక్టీరియా ఆకు ఎండు తెగులు",
+      "is_healthy": false,
+      "category": "Bacterial Disease",
+      "category_te": "బాక్టీరియా వ్యాధి",
+      "summary": "Your rice plant may have Bacterial Leaf Blight, a common disease in paddy fields during rainy or windy weather.",
+      "summary_te": "మీ వరి పంటకు బాక్టీరియా ఆకు ఎండు తెగులు సోకి ఉండవచ్చు. వర్షాలు మరియు గాలుల సమయంలో ఇది వరి పొలాల్లో వేగంగా వ్యాపిస్తుంది."
+    },
+    "Rice___Brown_spot": {
+      "crop": "Rice",
+      "crop_te": "వరి",
+      "disease_name": "Brown Spot",
+      "disease_name_te": "వరి గోధుమ మచ్చ తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your rice plant shows signs of Brown Spot, a fungal disease often linked to weak soil nutrition or water stress.",
+      "summary_te": "మీ వరి ఆకుపై గోధుమ మచ్చ తెగులు లక్షణాలు కనిపిస్తున్నాయి. నేలలో పోషకాల లోపం లేదా నీటి ఎద్దడి ఉన్నప్పుడు ఇది ఎక్కువగా వస్తుంది."
+    },
+    "Rice___Leaf_smut": {
+      "crop": "Rice",
+      "crop_te": "వరి",
+      "disease_name": "Leaf Smut",
+      "disease_name_te": "వరి ఆకు కాటుక తెగులు (లీఫ్ స్మట్)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your rice plant may have Leaf Smut, a mild-to-moderate fungal infection causing tiny raised black spots on rice leaves.",
+      "summary_te": "మీ వరి మొక్కకు ఆకు కాటుక తెగులు సోకినట్లు కనిపిస్తోంది. ఆకులపై చిన్న నల్లని మచ్చలు ఏర్పడతాయి."
+    },
+    "Rice___Leaf_blast": {
+      "crop": "Rice",
+      "crop_te": "వరి",
+      "disease_name": "Rice Blast",
+      "disease_name_te": "వరి అగ్గి తెగులు (బ్లాస్ట్)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your rice plant shows signs of Rice Blast, a fungal disease that forms diamond-shaped spots and can affect grain filling.",
+      "summary_te": "మీ వరి మొక్కకు అగ్గి తెగులు సోకి ఉండవచ్చు. ఆకులపై కంటి ఆకారంలో మచ్చలు వచ్చి గింజ కట్టడాన్ని ప్రభావితం చేస్తుంది."
+    },
+    "Rice___healthy": {
+      "crop": "Rice",
+      "crop_te": "వరి",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Your rice leaf looks healthy and green without visible disease symptoms.",
+      "summary_te": "మీ వరి ఆకు ఆరోగ్యంగా మరియు పచ్చగా ఉంది."
+    },
+    "Apple___Apple_scab": {
+      "crop": "Apple",
+      "crop_te": "ఆపిల్",
+      "disease_name": "Apple Scab",
+      "disease_name_te": "ఆపిల్ స్కాబ్ (మచ్చ తెగులు)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your apple tree leaf may have Apple Scab, a common fungal disease that causes olive-green to dark velvety spots.",
+      "summary_te": "మీ ఆపిల్ చెట్టు ఆకుకు ఆపిల్ స్కాబ్ అనే ఫంగల్ వ్యాధి సోకి ఉండవచ్చు."
+    },
+    "Apple___Black_rot": {
+      "crop": "Apple",
+      "crop_te": "ఆపిల్",
+      "disease_name": "Black Rot",
+      "disease_name_te": "ఆపిల్ నల్ల కుళ్ళు తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your apple leaf shows signs of Black Rot, a fungal infection that can affect leaves, twigs, and fruit.",
+      "summary_te": "మీ ఆపిల్ ఆకుపై నల్ల కుళ్ళు తెగులు లక్షణాలు కనిపిస్తున్నాయి."
+    },
+    "Apple___Cedar_apple_rust": {
+      "crop": "Apple",
+      "crop_te": "ఆపిల్",
+      "disease_name": "Cedar Apple Rust",
+      "disease_name_te": "ఆపిల్ కుంకుమ తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your apple leaf may have Cedar Apple Rust, which forms bright yellow-orange spots on upper leaf surfaces.",
+      "summary_te": "మీ ఆపిల్ ఆకుపై పసుపు-నారింజ రంగు మచ్చలు కలిగించే కుంకుమ తెగులు సోకి ఉండవచ్చు."
+    },
+    "Apple___healthy": {
+      "crop": "Apple",
+      "crop_te": "ఆపిల్",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Your apple leaf appears healthy with no signs of fungal spots or rot.",
+      "summary_te": "మీ ఆపిల్ ఆకు ఆరోగ్యంగా ఉంది."
+    },
+    "Grape___Black_rot": {
+      "crop": "Grape",
+      "crop_te": "ద్రాక్ష",
+      "disease_name": "Black Rot",
+      "disease_name_te": "ద్రాక్ష నల్ల కుళ్ళు తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your grape leaf may have Black Rot, a fungal disease that appears during warm and humid weather and can also damage grape berries.",
+      "summary_te": "మీ ద్రాక్ష ఆకుకు నల్ల కుళ్ళు తెగులు సోకి ఉండవచ్చు. వెచ్చని మరియు తేమ వాతావరణంలో ఇది ద్రాక్ష గుత్తులను కూడా దెబ్బతీస్తుంది."
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "crop": "Grape",
+      "crop_te": "ద్రాక్ష",
+      "disease_name": "Esca (Black Measles)",
+      "disease_name_te": "ద్రాక్ష ఎస్కా (ఆకు చారల తెగులు)",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your grapevine leaf shows signs of Esca (Black Measles), a wood and leaf fungal condition causing tiger-stripe patterns.",
+      "summary_te": "మీ ద్రాక్ష ఆకుపై చారల తెగులు (ఎస్కా) లక్షణాలు కనిపిస్తున్నాయి."
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "crop": "Grape",
+      "crop_te": "ద్రాక్ష",
+      "disease_name": "Leaf Blight",
+      "disease_name_te": "ద్రాక్ష ఆకు మాడు తెగులు",
+      "is_healthy": false,
+      "category": "Fungal Disease",
+      "category_te": "శిలీంధ్ర వ్యాధి",
+      "summary": "Your grape leaf may have Leaf Blight, a fungal spot disease that weakens older leaves late in the season.",
+      "summary_te": "మీ ద్రాక్ష ఆకుకు ఆకు మాడు తెగులు సోకి ఉండవచ్చు."
+    },
+    "Grape___healthy": {
+      "crop": "Grape",
+      "crop_te": "ద్రాక్ష",
+      "disease_name": "Healthy",
+      "disease_name_te": "ఆరోగ్యకరమైన ఆకు",
+      "is_healthy": true,
+      "category": "Healthy",
+      "category_te": "ఆరోగ్యకరమైనది",
+      "summary": "Your grape leaf looks healthy and clean with no visible disease marks.",
+      "summary_te": "మీ ద్రాక్ష ఆకు ఆరోగ్యంగా ఉంది."
+    }
+  }
+}

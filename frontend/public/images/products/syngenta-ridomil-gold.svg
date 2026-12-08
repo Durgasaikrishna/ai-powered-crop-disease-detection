@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" fill="none">
+  <rect width="320" height="220" rx="16" fill="#FEFCE8"/>
+  <circle cx="160" cy="115" r="82" fill="#FEF08A"/>
+  <path d="M98 42 H222 L232 184 Q232 194 220 194 H100 Q88 194 88 184 Z" fill="#FFFFFF" stroke="#CA8A04" stroke-width="3"/>
+  <rect x="98" y="42" width="124" height="24" rx="4" fill="#B45309"/>
+  <text x="160" y="58" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">CROP PROTECTION • 100 g</text>
+  <rect x="110" y="78" width="100" height="60" rx="10" fill="#FEF9C3"/>
+  <path d="M135 124 C135 104 154 92 178 96 C174 116 158 130 135 124 Z" fill="#16A34A"/>
+  <text x="160" y="157" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#78350F">Ridomil Gold</text>
+  <text x="160" y="174" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9.5" font-weight="600" fill="#713F12">Metalaxyl-M + Mancozeb WP</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" width="320" height="220" fill="none">
+  <rect width="320" height="220" rx="16" fill="#ECFEFF"/>
+  <circle cx="160" cy="115" r="82" fill="#CFFAFE"/>
+  <rect x="142" y="28" width="36" height="18" rx="4" fill="#0F766E"/>
+  <path d="M138 46 H182 L194 68 V186 Q194 196 184 196 H136 Q126 196 126 186 V68 Z" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+  <rect x="126" y="80" width="68" height="84" fill="#CCFBF1"/>
+  <text x="160" y="72" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="700" fill="#0F766E">INSECTICIDE • 100 ml</text>
+  <circle cx="160" cy="112" r="20" fill="#14B8A6" opacity="0.25"/>
+  <path d="M146 120 C146 104 158 96 174 100 C170 114 160 124 146 120 Z" fill="#0F766E"/>
+  <text x="160" y="146" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#134E4A">Bayer Confidor</text>
+  <text x="160" y="160" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="8.5" font-weight="600" fill="#334155">Imidacloprid 17.8% SL</text>
+</svg>

@@ -1,0 +1,286 @@
+{
+  "prevention": {
+    "Tomato___Early_blight": {
+      "en": [
+        "Rotate tomatoes with non-solanaceous crops (such as pulses or maize) every 2-3 years.",
+        "Mulch soil around the base with clean straw to stop soil spores splashing onto lower leaves.",
+        "Water at the root zone early in the day instead of overhead sprinkling."
+      ],
+      "te": [
+        "ప్రతి 2-3 సంవత్సరాలకు టమోటా బదులు పప్పుధాన్యాలు లేదా మొక్కజొన్న వంటి పంటలతో పంట మార్పిడి చేయండి.",
+        "మట్టి మచ్చలు క్రింది ఆకులపై చిందకుండా మొక్క మొదళ్ళ చుట్టూ శుభ్రమైన గడ్డి పరచండి.",
+        "పై నుండి చల్లకుండా ఉదయం వేళ మొక్క మొదళ్ళ వద్ద మాత్రమే నీరు పెట్టండి."
+      ]
+    },
+    "Tomato___Late_blight": {
+      "en": [
+        "Plant healthy disease-free seedlings with wide spacing for airflow.",
+        "Avoid working in the field when leaves are wet with rain or dew.",
+        "Ensure good field drainage so rainwater does not stand near roots."
+      ],
+      "te": [
+        "వ్యాధి లేని ఆరోగ్యకరమైన నారును సరైన దూరంలో నాటండి.",
+        "వర్షం లేదా మంచుతో ఆకులు తడిగా ఉన్నప్పుడు పొలంలో కలుపు తీయడం వంటి పనులు చేయకండి.",
+        "వర్షపు నీరు పొలంలో నిల్వ ఉండకుండా కాలువలు ఏర్పాటు చేయండి."
+      ]
+    },
+    "Tomato___Bacterial_spot": {
+      "en": [
+        "Use certified disease-free seeds or seedlings from a trusted nursery.",
+        "Avoid overhead irrigation and clean pruning tools frequently.",
+        "Do not plant tomatoes right after peppers or potatoes in the same field."
+      ],
+      "te": [
+        "నమ్మకమైన నర్సరీ నుండి వ్యాధి రహిత సర్టిఫైడ్ విత్తనాలు లేదా నారు తీసుకోండి.",
+        "పై నుండి నీరు చల్లడం మానండి మరియు పనిముట్లను శుభ్రంగా ఉంచండి.",
+        "మిరప లేదా బంగాళాదుంప తర్వాత వెంటనే అదే పొలంలో టమోటా వేయకండి."
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "en": [
+        "Improve airflow by pruning excess side shoots and keeping proper plant spacing.",
+        "Open polyhouse vents during daytime to reduce indoor humidity.",
+        "Water in the morning so excess moisture evaporates quickly."
+      ],
+      "te": [
+        "అదనపు పక్క కొమ్మలను తొలగించి మొక్కల మధ్య గాలి ప్రసరణ పెంచండి.",
+        "పాలీహౌస్ అయితే పగటిపూట వెంటిలేషన్ తెరిచి తేమను తగ్గించండి.",
+        "ఉదయం పూట మాత్రమే నీరు పెట్టండి."
+      ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "en": [
+        "Stake tomato plants off the ground and use mulch.",
+        "Remove crop residues after harvest instead of leaving them on the soil.",
+        "Control weeds around the field border."
+      ],
+      "te": [
+        "టమోటా మొక్కలకు కర్రల ఆధారం ఇచ్చి నేలకు తగలకుండా ఉంచండి.",
+        "పంట కోత తర్వాత పాత మొక్కల వ్యర్థాలను పొలం నుండి తొలగించండి.",
+        "గట్ల చుట్టూ కలుపు మొక్కలు లేకుండా చూడండి."
+      ]
+    },
+    "Tomato___Yellow_Leaf_Curl_Virus": {
+      "en": [
+        "Protect young nurseries using fine insect-proof nets to keep whiteflies away.",
+        "Install yellow sticky traps in the field to monitor and reduce whiteflies.",
+        "Remove weed hosts near the field before transplanting."
+      ],
+      "te": [
+        "తెల్లదోమ రాకుండా నారుమడిపై సన్నని కీటక నిరోధక వల వేయండి.",
+        "పొలంలో తెల్లదోమల నియంత్రణకు పసుపు జిగురు అట్టలు అమర్చండి.",
+        "నాట్లు వేసే ముందు పొలం చుట్టుపక్కల కలుపు మొక్కలను తొలగించండి."
+      ]
+    },
+    "Tomato___healthy": {
+      "en": [
+        "Continue morning root-zone watering and weekly leaf checks.",
+        "Keep weeds cleared and maintain balanced organic nutrition."
+      ],
+      "te": [
+        "ఉదయం వేళ మొదళ్ళ వద్ద నీరు పెట్టడం మరియు వారానికోసారి ఆకులను పరిశీలించడం కొనసాగించండి.",
+        "కలుపు లేకుండా చూస్తూ సమతుల్య సేంద్రియ పోషకాలు అందించండి."
+      ]
+    },
+    "Potato___Early_blight": {
+      "en": [
+        "Practice 2-3 year crop rotation away from potato and tomato.",
+        "Maintain healthy plant vigor with balanced compost and soil nutrients.",
+        "Avoid overhead watering late in the evening."
+      ],
+      "te": [
+        "బంగాళాదుంప మరియు టమోటాతో కాకుండా ఇతర పంటలతో 2-3 ఏళ్ళు పంట మార్పిడి చేయండి.",
+        "సరైన సేంద్రియ ఎరువులతో మొక్కలు ఆరోగ్యంగా పెరిగేలా చూడండి.",
+        "సాయంత్రం వేళల్లో పై నుండి నీరు చల్లకండి."
+      ]
+    },
+    "Potato___Late_blight": {
+      "en": [
+        "Use certified healthy seed tubers only.",
+        "Earth up soil properly over tubers and destroy volunteer potato plants.",
+        "Watch weather forecasts for cool, foggy, rainy spells and inspect fields daily."
+      ],
+      "te": [
+        "ఆరోగ్యకరమైన సర్టిఫైడ్ విత్తన దుంపలను మాత్రమే వాడండి.",
+        "దుంపల చుట్టూ మట్టిని బాగా ఎగదోయండి.",
+        "మబ్బులు, చల్లని వర్షపు రోజుల్లో ప్రతిరోజూ పొలాన్ని పరిశీలించండి."
+      ]
+    },
+    "Potato___healthy": {
+      "en": [
+        "Keep soil well-drained and continue earthing up around stems as tubers grow."
+      ],
+      "te": [
+        "నేలలో నీరు నిల్వ ఉండకుండా చూస్తూ మొక్కల మొదళ్ళకు మట్టి ఎగదోస్తూ ఉండండి."
+      ]
+    },
+    "Corn___Common_rust": {
+      "en": [
+        "Choose locally adapted rust-tolerant maize varieties.",
+        "Sow on time as recommended for your district so plants avoid peak rust weather.",
+        "Keep field free of weeds and excess moisture."
+      ],
+      "te": [
+        "మీ ప్రాంతానికి అనుకూలమైన వ్యాధి నిరోధక మొక్కజొన్న రకాలను ఎంచుకోండి.",
+        "జిల్లా వ్యవసాయ శాఖ సూచించిన సరైన సమయంలోనే విత్తనాలు వేయండి.",
+        "పొలంలో కలుపు మరియు అధిక తేమ లేకుండా చూడండి."
+      ]
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "en": [
+        "Plant tolerant maize hybrids recommended by local agricultural universities.",
+        "Rotate maize with legume or pulse crops and manage old crop stalks after harvest."
+      ],
+      "te": [
+        "వ్యవసాయ విశ్వవిద్యాలయం సిఫారసు చేసిన నిరోధక రకాలను నాటండి.",
+        "పప్పుధాన్యాల పంటలతో పంట మార్పిడి చేయండి మరియు కోత తర్వాత పాత కంకి కాండాలను శుభ్రం చేయండి."
+      ]
+    },
+    "Corn___Cercospora_leaf_spot_Gray_leaf_spot": {
+      "en": [
+        "Rotate crops and avoid continuous maize on the same land.",
+        "Ensure good spacing and airflow between plant rows."
+      ],
+      "te": [
+        "ఒకే పొలంలో వరుసగా మొక్కజొన్న వేయకుండా పంట మార్పిడి చేయండి.",
+        "వరుసల మధ్య సరైన దూరం ఉంచి గాలి ప్రసరణ ఉండేలా చూడండి."
+      ]
+    },
+    "Corn___healthy": {
+      "en": [
+        "Maintain weed-free rows and balanced nutrient management."
+      ],
+      "te": [
+        "వరుసల మధ్య కలుపు లేకుండా చూస్తూ సమతుల్య ఎరువులు వేయండి."
+      ]
+    },
+    "Rice___Bacterial_leaf_blight": {
+      "en": [
+        "Grow resistant rice varieties recommended by your local agricultural center.",
+        "Avoid excess nitrogen (urea) fertilizer and maintain clean bunds.",
+        "Do not let irrigation water flow directly from an infected field into a healthy field."
+      ],
+      "te": [
+        "స్థానిక వ్యవసాయ కేంద్రం సూచించిన తెగులు తట్టుకునే వరి రకాలను సాగు చేయండి.",
+        "యూరియా ఎక్కువగా వేయకండి మరియు గట్లను శుభ్రంగా ఉంచండి.",
+        "తెగులు సోకిన మడి నుండి నీరు ఆరోగ్యమైన మడిలోకి వెళ్ళకుండా ఆపండి."
+      ]
+    },
+    "Rice___Brown_spot": {
+      "en": [
+        "Improve soil fertility with organic matter and balanced potash/zinc as per soil test.",
+        "Use clean, treated seeds and avoid drought stress in the paddy field."
+      ],
+      "te": [
+        "మట్టి పరీక్ష ప్రకారం సేంద్రియ ఎరువులు మరియు పొటాష్, జింక్ పోషకాలను సరిగ్గా అందించండి.",
+        "శుద్ధి చేసిన విత్తనాలను వాడండి మరియు వరి పొలం ఎండిపోకుండా చూడండి."
+      ]
+    },
+    "Rice___Leaf_smut": {
+      "en": [
+        "Maintain proper plant spacing and avoid excessive nitrogen application.",
+        "Remove infected straw residues after harvest."
+      ],
+      "te": [
+        "నాట్ల మధ్య సరైన దూరం ఉంచండి మరియు అధిక నత్రజని వాడకండి.",
+        "కోత తర్వాత తెగులు సోకిన గడ్డిని పొలంలో వదిలేయకండి."
+      ]
+    },
+    "Rice___Leaf_blast": {
+      "en": [
+        "Use blast-resistant varieties and treat seeds before nursery sowing.",
+        "Apply nitrogen fertilizer in split doses instead of one heavy dose.",
+        "Avoid deep water stagnation and weed buildup."
+      ],
+      "te": [
+        "అగ్గి తెగులు తట్టుకునే రకాలను ఎంచుకుని విత్తన శుద్ధి చేయండి.",
+        "నత్రజని ఎరువును ఒకేసారి కాకుండా దశలవారీగా వేయండి.",
+        "పొలంలో కలుపు లేకుండా శుభ్రంగా ఉంచండి."
+      ]
+    },
+    "Rice___healthy": {
+      "en": [
+        "Keep monitoring leaf color and water levels regularly."
+      ],
+      "te": [
+        "ఆకుల రంగును మరియు మడిలో నీటి స్థాయిని ఎప్పటికప్పుడు గమనిస్తూ ఉండండి."
+      ]
+    },
+    "Apple___Apple_scab": {
+      "en": [
+        "Rake up and compost/remove fallen apple leaves after autumn leaf drop.",
+        "Prune branches for good sunlight and air movement inside the tree canopy."
+      ],
+      "te": [
+        "రాలిన ఆపిల్ ఆకులను తోటలో ఉంచకుండా ఏరి శుభ్రం చేయండి.",
+        "చెట్టు లోపలికి గాలి, ఎండ తగిలేలా కొమ్మలను కత్తిరించండి."
+      ]
+    },
+    "Apple___Black_rot": {
+      "en": [
+        "Prune out dead twigs and remove mummified fruits clinging to branches.",
+        "Avoid bruising trees during orchard operations."
+      ],
+      "te": [
+        "ఎండిన కొమ్మలు మరియు చెట్టుపై ఉన్న కుళ్ళిన కాయలను కత్తిరించి తొలగించండి.",
+        "పని చేసేటప్పుడు చెట్టు బెరడుకు గాయాలు కాకుండా జాగ్రత్త పడండి."
+      ]
+    },
+    "Apple___Cedar_apple_rust": {
+      "en": [
+        "Choose rust-resistant apple cultivars where possible.",
+        "Inspect nearby juniper/cedar host shrubs if present near the orchard."
+      ],
+      "te": [
+        "సాధ్యమైనంతవరకు కుంకుమ తెగులు తట్టుకునే ఆపిల్ రకాలను పెంచండి.",
+        "తోట చుట్టుపక్కల ఇతర అతిథేయ పొదలను గమనించండి."
+      ]
+    },
+    "Apple___healthy": {
+      "en": [
+        "Continue seasonal pruning, clean orchard floors, and drip irrigation."
+      ],
+      "te": [
+        "సరైన సమయంలో కొమ్మల కత్తిరింపు మరియు తోట శుభ్రతను కొనసాగించండి."
+      ]
+    },
+    "Grape___Black_rot": {
+      "en": [
+        "Remove dried mummified berries and infected canes during winter pruning.",
+        "Train vines for good airflow so morning dew dries fast."
+      ],
+      "te": [
+        "శీతాకాలపు కత్తిరింపు సమయంలో ఎండిన కాయలు మరియు తెగులు కొమ్మలను తొలగించండి.",
+        "తీగల మధ్య గాలి ఆడేలా సరిగ్గా కట్టండి."
+      ]
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "en": [
+        "Make pruning cuts during dry weather and protect large wood cuts.",
+        "Sanitize pruning blades between vines."
+      ],
+      "te": [
+        "పొడి వాతావరణంలోనే కొమ్మల కత్తిరింపు చేయండి.",
+        "కత్తిరించే కత్తెరలను ఒక తీగ నుండి మరొక తీగకు వాడే ముందు శుభ్రం చేయండి."
+      ]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "en": [
+        "Keep canopy open through proper shoot thinning and remove fallen leaves.",
+        "Avoid overhead irrigation."
+      ],
+      "te": [
+        "అదనపు కొమ్మలను తీసివేసి గాలి వెలుతురు ఉండేలా చూడండి మరియు రాలిన ఆకులను శుభ్రం చేయండి.",
+        "పై నుండి నీరు చల్లడం మానండి."
+      ]
+    },
+    "Grape___healthy": {
+      "en": [
+        "Maintain regular vine inspection and clean trellis airflow."
+      ],
+      "te": [
+        "క్రమం తప్పకుండా తీగలను పరిశీలిస్తూ తోటను శుభ్రంగా ఉంచండి."
+      ]
+    }
+  }
+}

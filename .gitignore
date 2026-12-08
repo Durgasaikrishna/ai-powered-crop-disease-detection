@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Environment variables
+.env
+backend/.env
+frontend/.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+npm-debug.log*
+
+# Databases and uploads
+backend/data/*.db
+backend/data/*.sqlite3
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Datasets (keep instructions and scripts, ignore raw/processed images)
+datasets/raw/*
+!datasets/raw/.gitkeep
+datasets/processed/*
+!datasets/processed/.gitkeep
+
+# Trained model weights (ignore large binaries, keep README and .gitkeep)
+models/tensorflow/*.keras
+models/tensorflow/*.h5
+models/tensorflow/*.json
+models/pytorch/*.pth
+models/pytorch/*.pt
+models/pytorch/*.json
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

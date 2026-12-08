@@ -1,0 +1,276 @@
+{
+  "treatments": {
+    "Tomato___Early_blight": {
+      "en": [
+        "Carefully remove badly affected lower leaves and dispose of them away from the field.",
+        "Avoid wetting the leaves while watering; water only at the soil base.",
+        "Seek advice from your local agricultural officer or Krishi Vigyan Kendra (KVK) for a suitable safe fungicide and approved dosage if the spots keep spreading."
+      ],
+      "te": [
+        "తెగులు ఎక్కువగా సోకిన క్రింది ఆకులను జాగ్రత్తగా తుంచి పొలానికి దూరంగా పారవేయండి.",
+        "ఆకులను తడపకుండా మొక్క మొదళ్ళ వద్ద మాత్రమే నీరు పెట్టండి.",
+        "మచ్చలు ఇంకా పెరుగుతుంటే తగిన సురక్షిత మందు మరియు సరైన మోతాదు కోసం మీ స్థానిక వ్యవసాయ అధికారి లేదా KVK నిపుణులను సంప్రదించండి."
+      ]
+    },
+    "Tomato___Late_blight": {
+      "en": [
+        "Immediately remove and destroy severely infected leaves or plants so the disease does not spread to nearby healthy rows.",
+        "Improve drainage and stop overhead watering right away.",
+        "Because Late Blight spreads rapidly, contact your local agricultural officer promptly for field-specific safe treatment guidance."
+      ],
+      "te": [
+        "వ్యాధి పక్క మొక్కలకు వ్యాపించకుండా తీవ్రంగా సోకిన ఆకులు లేదా మొక్కలను వెంటనే తీసి నాశనం చేయండి.",
+        "పొలంలో నీరు నిల్వ ఉండకుండా బయటకు పంపండి.",
+        "ఈ తెగులు చాలా వేగంగా వ్యాపిస్తుంది కాబట్టి వెంటనే మీ స్థానిక వ్యవసాయ అధికారిని సంప్రదించి తగిన చికిత్స తీసుకోండి."
+      ]
+    },
+    "Tomato___Bacterial_spot": {
+      "en": [
+        "Remove heavily spotted leaves and avoid touching wet plants to prevent spreading bacteria by hand.",
+        "Switch to root-level watering only.",
+        "Consult a local agricultural officer to confirm whether a recommended copper-based or biological option is appropriate for your crop stage."
+      ],
+      "te": [
+        "మచ్చలు ఎక్కువగా ఉన్న ఆకులను తొలగించండి. ఆకులు తడిగా ఉన్నప్పుడు మొక్కలను తాకకండి.",
+        "మొక్క మొదళ్ళ వద్ద మాత్రమే నీరు ఇవ్వండి.",
+        "మీ పంట దశకు సరిపోయే సురక్షిత నివారణ పద్ధతి కోసం స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Tomato___Leaf_Mold": {
+      "en": [
+        "Remove affected lower leaves gently and increase spacing/ventilation to lower humidity.",
+        "Water early in the morning at the base.",
+        "Consult your local agricultural specialist if mold continues to spread across upper leaves."
+      ],
+      "te": [
+        "బూజు సోకిన క్రింది ఆకులను నెమ్మదిగా తొలగించి మొక్కల మధ్య గాలి ప్రసరణ పెంచండి.",
+        "ఉదయం వేళ మొక్క మొదళ్ళలో నీరు పెట్టండి.",
+        "పై ఆకులకు కూడా వ్యాపిస్తే స్థానిక వ్యవసాయ నిపుణుల సలహా తీసుకోండి."
+      ]
+    },
+    "Tomato___Septoria_leaf_spot": {
+      "en": [
+        "Pluck off infected lower leaves early and wash hands/tools afterward.",
+        "Keep mulch around the plant base to block soil splash.",
+        "Speak with your local agricultural officer for safe approved spray options if needed."
+      ],
+      "te": [
+        "వ్యాధి సోకిన క్రింది ఆకులను ప్రారంభంలోనే తుంచి చేతులు, పనిముట్లను శుభ్రం చేయండి.",
+        "మట్టి చిందకుండా మొక్క మొదళ్ళ వద్ద గడ్డి లేదా మల్చింగ్ వేయండి.",
+        "అవసరమైతే సురక్షిత మందుల సలహా కోసం వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Tomato___Yellow_Leaf_Curl_Virus": {
+      "en": [
+        "Viral diseases cannot be cured once inside a plant; gently uproot and bury or dispose of severely stunted plants early to protect healthy ones.",
+        "Use yellow sticky traps and consult your local agricultural officer on safe whitefly management.",
+        "Keep weeds cleared around the field."
+      ],
+      "te": [
+        "వైరస్ సోకిన మొక్కకు పూర్తిగా నయం చేసే మందు ఉండదు; ఆరోగ్యకరమైన మొక్కలను కాపాడటానికి తీవ్రంగా దెబ్బతిన్న మొక్కలను ప్రారంభంలోనే పీకి దూరంగా వేయండి.",
+        "తెల్లదోమ నియంత్రణకు పసుపు జిగురు అట్టలు వాడండి మరియు వ్యవసాయ అధికారి సలహా తీసుకోండి.",
+        "పొలం చుట్టూ కలుపు లేకుండా శుభ్రంగా ఉంచండి."
+      ]
+    },
+    "Tomato___healthy": {
+      "en": [
+        "No treatment is needed! Keep up good watering, weeding, and regular field inspection."
+      ],
+      "te": [
+        "ఎలాంటి మందులు అవసరం లేదు! సరైన నీటి యాజమాన్యం మరియు వారానికోసారి పంట పరిశీలన కొనసాగించండి."
+      ]
+    },
+    "Potato___Early_blight": {
+      "en": [
+        "Remove badly affected lower leaves and check plant nutrition.",
+        "Avoid water stress and consult a local agricultural officer before applying any crop protection product."
+      ],
+      "te": [
+        "తెగులు ఎక్కువగా ఉన్న క్రింది ఆకులను తొలగించి, మొక్కకు పోషకాలు సరిగ్గా అందుతున్నాయో చూడండి.",
+        "నీటి ఎద్దడి లేకుండా చూసి, ఏదైనా మందు వాడే ముందు వ్యవసాయ అధికారి సలహా తీసుకోండి."
+      ]
+    },
+    "Potato___Late_blight": {
+      "en": [
+        "Remove and destroy infected foliage patches immediately and prevent water stagnation.",
+        "Contact your nearest agricultural officer or KVK immediately for approved blight management steps to protect tubers."
+      ],
+      "te": [
+        "తెగులు సోకిన ఆకులను వెంటనే తొలగించి నాశనం చేయండి మరియు పొలంలో నీరు నిల్వ ఉండకుండా చూడండి.",
+        "దుంపలను కాపాడుకోవడానికి వెంటనే స్థానిక వ్యవసాయ అధికారి లేదా KVK నిపుణులను సంప్రదించండి."
+      ]
+    },
+    "Potato___healthy": {
+      "en": [
+        "No treatment required. Continue regular monitoring and proper soil earthing-up."
+      ],
+      "te": [
+        "ఎలాంటి చికిత్స అవసరం లేదు. క్రమంగా పంటను గమనిస్తూ మట్టి ఎగదోయడం కొనసాగించండి."
+      ]
+    },
+    "Corn___Common_rust": {
+      "en": [
+        "Mild rust on older leaves often causes little damage; avoid excess nitrogen.",
+        "If rust spreads rapidly onto upper leaves near the cob, consult your local agricultural officer for safe guidance."
+      ],
+      "te": [
+        "పాత ఆకులపై స్వల్పంగా ఉంటే పెద్ద నష్టం ఉండదు; నత్రజని ఎరువులు తగ్గించండి.",
+        "కంకి దగ్గరి పై ఆకులకు వేగంగా వ్యాపిస్తే స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Corn___Northern_Leaf_Blight": {
+      "en": [
+        "Remove heavily infected lower leaves where practical and keep rows weed-free.",
+        "Ask your local agricultural officer whether crop-stage protection is needed for your variety."
+      ],
+      "te": [
+        "వీలైతే తీవ్రంగా దెబ్బతిన్న క్రింది ఆకులను తొలగించి, కలుపు లేకుండా చూడండి.",
+        "మీ రకానికి తగిన నివారణ చర్యల కోసం స్థానిక వ్యవసాయ అధికారిని అడగండి."
+      ]
+    },
+    "Corn___Cercospora_leaf_spot_Gray_leaf_spot": {
+      "en": [
+        "Ensure good field drainage and avoid excess nitrogen.",
+        "Seek local agronomist advice if spots reach the ear leaf before grain filling."
+      ],
+      "te": [
+        "పొలంలో నీరు నిల్వ ఉండకుండా చూడండి మరియు అధిక నత్రజని వేయకండి.",
+        "కంకి ఆకుపై మచ్చలు చేరితే స్థానిక వ్యవసాయ శాస్త్రవేత్త సలహా తీసుకోండి."
+      ]
+    },
+    "Corn___healthy": {
+      "en": [
+        "No treatment needed. Maintain balanced nutrition and timely irrigation."
+      ],
+      "te": [
+        "ఎలాంటి చికిత్స అవసరం లేదు. సమతుల్య ఎరువులు మరియు సరైన సమయంలో నీరు అందించండి."
+      ]
+    },
+    "Rice___Bacterial_leaf_blight": {
+      "en": [
+        "Temporarily drain standing water from the paddy field and stop urea top-dressing until symptoms settle.",
+        "Avoid walking through wet fields when plants are dripping.",
+        "Consult your local agricultural officer for approved management advice suitable for your paddy stage."
+      ],
+      "te": [
+        "మడిలో నిల్వ ఉన్న నీటిని తాత్కాలికంగా తీసివేయండి మరియు యూరియా వేయడం ఆపండి.",
+        "మొక్కలు తడిగా ఉన్నప్పుడు పొలంలో ఎక్కువగా తిరగకండి.",
+        "మీ వరి పంట దశకు తగిన సలహా కోసం స్థానిక వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Rice___Brown_spot": {
+      "en": [
+        "Check soil nutrient balance (especially potash and organic matter) and avoid field drying stress.",
+        "Consult your local agricultural officer for safe treatment and nutrient correction."
+      ],
+      "te": [
+        "నేలలో పోషకాల లోపాన్ని (ముఖ్యంగా పొటాష్) సరిదిద్దండి మరియు మడి పూర్తిగా ఎండిపోకుండా చూడండి.",
+        "తగిన చికిత్స మరియు పోషకాల సలహా కోసం వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Rice___Leaf_smut": {
+      "en": [
+        "Leaf smut is usually mild and rarely causes heavy yield loss; avoid excess urea.",
+        "Seek local agricultural guidance only if widespread yellowing occurs."
+      ],
+      "te": [
+        "ఆకు కాటుక తెగులు సాధారణంగా స్వల్పంగానే ఉంటుంది; అధిక యూరియా వేయడం ఆపండి.",
+        "ఆకులు ఎక్కువగా పసుపు రంగులోకి మారితేనే వ్యవసాయ అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Rice___Leaf_blast": {
+      "en": [
+        "Stop nitrogen fertilizer application immediately and maintain thin standing water (avoid drying stress).",
+        "Remove grassy weeds from bunds and contact your local agricultural officer promptly for safe blast control."
+      ],
+      "te": [
+        "వెంటనే నత్రజని ఎరువులు వేయడం ఆపండి మరియు మడిలో కలుపు మొక్కలను తీసివేయండి.",
+        "అగ్గి తెగులు వేగంగా నష్టం చేస్తుంది కాబట్టి వెంటనే స్థానిక వ్యవసాయ అధికారిని సంప్రదించి సురక్షిత నివారణ తీసుకోండి."
+      ]
+    },
+    "Rice___healthy": {
+      "en": [
+        "No treatment needed! Maintain clean bunds and proper water management."
+      ],
+      "te": [
+        "ఎలాంటి మందులు అవసరం లేదు! గట్లను శుభ్రంగా ఉంచుతూ సరైన నీటి యాజమాన్యం పాటించండి."
+      ]
+    },
+    "Apple___Apple_scab": {
+      "en": [
+        "Prune crowded shoots and remove severely spotted fallen leaves.",
+        "Consult a local horticulture officer for safe seasonal orchard protection."
+      ],
+      "te": [
+        "గుబురుగా ఉన్న కొమ్మలను కత్తిరించి, రాలిన వ్యాధిగ్రస్త ఆకులను తొలగించండి.",
+        "తగిన తోట రక్షణ కోసం స్థానిక ఉద్యానవన అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Apple___Black_rot": {
+      "en": [
+        "Prune out infected twigs/cankers and dispose of them safely away from the orchard.",
+        "Consult a horticulture specialist for safe orchard care."
+      ],
+      "te": [
+        "వ్యాధి సోకిన కొమ్మలను కత్తిరించి తోటకు దూరంగా పారవేయండి.",
+        "సరైన చికిత్స కోసం ఉద్యానవన నిపుణులను సంప్రదించండి."
+      ]
+    },
+    "Apple___Cedar_apple_rust": {
+      "en": [
+        "Remove heavily infected leaves where practical and keep trees well-nourished.",
+        "Ask your local horticulture officer for approved preventive options before the next season."
+      ],
+      "te": [
+        "వీలైనంతవరకు తీవ్రంగా సోకిన ఆకులను తొలగించి చెట్టుకు సరైన పోషకాలు ఇవ్వండి.",
+        "వచ్చే సీజన్‌కు ముందు స్థానిక ఉద్యానవన అధికారి నుండి తగిన సలహా తీసుకోండి."
+      ]
+    },
+    "Apple___healthy": {
+      "en": [
+        "No treatment required. Continue good orchard hygiene."
+      ],
+      "te": [
+        "ఎలాంటి చికిత్స అవసరం లేదు. తోట శుభ్రతను కొనసాగించండి."
+      ]
+    },
+    "Grape___Black_rot": {
+      "en": [
+        "Remove infected leaves and shriveled berries immediately so spores do not spread to healthy clusters.",
+        "Consult your local horticulture officer for safe cluster-protection advice."
+      ],
+      "te": [
+        "ఆరోగ్యకరమైన ద్రాక్ష గుత్తులకు వ్యాపించకుండా వ్యాధి సోకిన ఆకులు, కాయలను వెంటనే తొలగించండి.",
+        "సురక్షిత పంట రక్షణ సలహా కోసం స్థానిక ఉద్యానవన అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Grape___Esca_(Black_Measles)": {
+      "en": [
+        "Prune out severely affected dead wood during dry weather and clean tools between vines.",
+        "Consult a qualified viticulture or horticulture officer to examine the vine trunk."
+      ],
+      "te": [
+        "పొడి వాతావరణంలో ఎండిన కొమ్మలను కత్తిరించి పనిముట్లను శుభ్రం చేయండి.",
+        "తీగ కాండాన్ని పరీక్షించేందుకు స్థానిక ఉద్యానవన అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+      "en": [
+        "Remove severely blighted older leaves and improve canopy airflow.",
+        "Contact your local horticulture officer if blight moves onto young shoots."
+      ],
+      "te": [
+        "తీవ్రంగా దెబ్బతిన్న పాత ఆకులను తొలగించి గాలి ప్రసరణ మెరుగుపరచండి.",
+        "లేత కొమ్మలకు వ్యాపిస్తే ఉద్యానవన అధికారిని సంప్రదించండి."
+      ]
+    },
+    "Grape___healthy": {
+      "en": [
+        "No treatment required. Continue balanced drip irrigation and regular vine checks."
+      ],
+      "te": [
+        "ఎలాంటి చికిత్స అవసరం లేదు. డ్రిప్ నీటి పారుదల మరియు తీగల పరిశీలన కొనసాగించండి."
+      ]
+    }
+  }
+}
